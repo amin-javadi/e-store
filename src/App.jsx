@@ -1,13 +1,12 @@
-import { useState } from 'react';
+import React from 'react';
+import { useRoutes } from 'react-router-dom';
+import routes from './routes';
 
 import './App.css';
 
 function App() {
-  return (
-    <>
-      <div className="min-h-screen bg-gray-800"></div>
-    </>
-  );
+  let router = useRoutes(routes);
+  return <>{router}</>;
 }
 
 export default App;
